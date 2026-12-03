@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/5678828b-2631-442d-87dd-0eed7229a5a4
+
 # AstroHab
 
 **Crew health monitoring for a space station.** AstroHab tracks six vital signs in real time, raises an alarm on a physical Arduino buzzer when something is wrong, and lets the commander talk to an AI assistant by voice in Arabic or English.
